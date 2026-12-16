@@ -18,7 +18,7 @@ Get the Amazon DE product image localization checklist (PDF) from the [latest re
 
 ## How to use it
 
-1. Download the PDF from the [latest release](https://github.com/binbin7418-dotcom/translate-matrix-guides/releases/latest), or open the copy in this repository.
+1. Download the PDF from the [latest release](https://github.com/binbin7418-dotcom/translate-matrix-guides/releases/latest).
 2. Work through the checklist for each localized product image before uploading it to Amazon.de.
 3. Re-run the check whenever the source image, on-image copy, or target listing changes.
 
